@@ -1,5 +1,5 @@
 <p align="center">
-  <img src=".../rkpuzzlelogo_light.png" alt="Logo RKPuzzles" width="220">
+  <img src="https://github.com/RaiderKnight/RKPuzzles/blob/main/rkpuzzlelogo_light.png" alt="Logo RKPuzzles" width="220">
 </p>
 
 <h1 align="center">RKPuzzles</h1>
@@ -22,9 +22,8 @@
 Vous avez une photo de vacances, le dessin de votre enfant, une image de votre chat ? Choisissez-la : RKPuzzles la découpe en pièces mélangées, et c'est à vous de la reconstituer. Plus vous réussissez, plus les puzzles grandissent, **de 15 pièces jusqu'à 256**.
 
 <p align="center">
-  <img src="docs/accueil.png" width="200"> <img src="docs/partie.png" width="200"> <img src="docs/victoire.png" width="200">
+  <img src="https://github.com/RaiderKnight/RKPuzzles/blob/main/AccueilRKP.png" width="300"> <img src="https://github.com/RaiderKnight/RKPuzzles/blob/main/ChooseImageRKP.png" width="300"> <img src="https://github.com/RaiderKnight/RKPuzzles/blob/main/PuzzleboardRKP.png" width="300">
 </p>
--->
 
 ## Ce que le jeu offre
 
